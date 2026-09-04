@@ -34,6 +34,8 @@ def _ensure_utf8_stdout() -> None:
         return
     import io
 
+import utils.transport
+import utils.session
     def _fix(stream):
         enc = ""
         if hasattr(stream, "encoding") and stream.encoding:
